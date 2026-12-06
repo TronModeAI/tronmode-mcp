@@ -57,3 +57,7 @@ The transport value is `streamableHttp` in Cline, not the registry's `streamable
 - **Connection still failing:** recheck the endpoint and OAuth configuration, then start a fresh Cline session. See the [TronMode website](https://tronmode.ai/) and [security information](https://tronmode.ai/security).
 
 For agent-oriented setup instructions, see [`llms-install.md`](./llms-install.md).
+
+## Repository scope and licence
+
+This repository contains public installation documentation, configuration and registry metadata for the hosted TronMode service. The hosted service itself is proprietary. The contents of this repository are available under the [MIT Licence](./LICENSE).

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.tronmode/memory",
+  "title": "TronMode Memory",
+  "description": "One governed memory across AI tools, with provenance, versions and access records. Free plan.",
+  "version": "0.1.1",
+  "websiteUrl": "https://tronmode.ai",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tronmode.ai/mcp"
+    }
+  ]
+}
