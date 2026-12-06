@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "tronmode": {
+      "type": "streamableHttp",
+      "url": "https://tronmode.ai/mcp",
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}

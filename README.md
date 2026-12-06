@@ -1,0 +1,59 @@
+# TronMode Memory MCP
+
+Connect Cline to [TronMode](https://tronmode.ai), a hosted memory vault for saving, recalling, correcting and deleting memories across AI tools.
+
+- **Remote endpoint:** `https://tronmode.ai/mcp`
+- **Transport:** Streamable HTTP
+- **Authentication:** TronMode OAuth in your browser
+- **Local installation:** None; no npm package, API key or bearer token is required
+- **Official registry:** `ai.tronmode/memory`
+
+## Add TronMode to Cline
+
+1. Open the Cline panel and select **MCP Servers**.
+2. Open **Remote Servers**.
+3. Enter **Server Name:** `TronMode` and **Server URL:** `https://tronmode.ai/mcp`.
+4. Select **Streamable HTTP**, then choose **Add Server**.
+5. When prompted, choose **Authenticate** and complete TronMode sign-in and consent in the browser.
+6. Ask Cline: `Use TronMode to list my organisations.`
+
+Cline should discover these eight tools:
+
+- `list_organisations`
+- `list_projects`
+- `save_memory`
+- `recall_memories`
+- `get_memory`
+- `correct_memory`
+- `forget_memory`
+- `send_to_slack`
+
+Do not enable automatic approval for memory writes, deletion or Slack delivery until you understand what each action will change.
+
+## Manual configuration
+
+Cline stores its configuration in `cline_mcp_settings.json`. Add the entry from [`cline_mcp_settings.example.json`](./cline_mcp_settings.example.json) under `mcpServers`:
+
+```json
+{
+  "mcpServers": {
+    "tronmode": {
+      "type": "streamableHttp",
+      "url": "https://tronmode.ai/mcp",
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
+```
+
+The transport value is `streamableHttp` in Cline, not the registry's `streamable-http` spelling. Do not add an `Authorization` header; OAuth is completed by the client.
+
+## Troubleshooting
+
+- **Authentication required:** choose Authenticate in Cline and finish the browser OAuth flow. A free TronMode account can be created during sign-in.
+- **HTTP 405 or legacy SSE errors:** confirm the type is exactly `streamableHttp` and the URL is exactly `https://tronmode.ai/mcp`.
+- **No organisations returned:** create or select an organisation in TronMode first, then reconnect if permissions changed.
+- **Connection still failing:** check [TronMode support](https://tronmode.ai/contact) and the [security information](https://tronmode.ai/security).
+
+For agent-oriented setup instructions, see [`llms-install.md`](./llms-install.md).
