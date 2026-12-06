@@ -54,6 +54,6 @@ The transport value is `streamableHttp` in Cline, not the registry's `streamable
 - **Authentication required:** choose Authenticate in Cline and finish the browser OAuth flow. A free TronMode account can be created during sign-in.
 - **HTTP 405 or legacy SSE errors:** confirm the type is exactly `streamableHttp` and the URL is exactly `https://tronmode.ai/mcp`.
 - **No organisations returned:** create or select an organisation in TronMode first, then reconnect if permissions changed.
-- **Connection still failing:** check [TronMode support](https://tronmode.ai/contact) and the [security information](https://tronmode.ai/security).
+- **Connection still failing:** recheck the endpoint and OAuth configuration, then start a fresh Cline session. See the [TronMode website](https://tronmode.ai/) and [security information](https://tronmode.ai/security).
 
 For agent-oriented setup instructions, see [`llms-install.md`](./llms-install.md).
