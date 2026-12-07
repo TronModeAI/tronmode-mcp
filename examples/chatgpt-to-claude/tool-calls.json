@@ -1,0 +1,26 @@
+{
+  "listOrganisations": { "name": "list_organisations", "arguments": {} },
+  "listProjects": {
+    "name": "list_projects",
+    "arguments": { "orgId": "<organisation UUID>" }
+  },
+  "save": {
+    "name": "save_memory",
+    "arguments": {
+      "orgId": "<organisation UUID>",
+      "projectId": "<project UUID>",
+      "kind": "decision",
+      "scope": "project",
+      "content": "Juniper-5934: Keep automatic checkout retries off until PAY-724 replays 173 timed-out payments with zero duplicate charges."
+    }
+  },
+  "recall": {
+    "name": "recall_memories",
+    "arguments": {
+      "orgId": "<organisation UUID>",
+      "projectId": "<project UUID>",
+      "query": "Juniper-5934 checkout decision",
+      "limit": 6
+    }
+  }
+}

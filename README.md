@@ -1,12 +1,16 @@
 # TronMode Memory MCP
 
-Connect Cline to [TronMode](https://tronmode.ai), a hosted memory vault for saving, recalling, correcting and deleting memories across AI tools.
+Connect AI tools to [TronMode](https://tronmode.ai) to save a decision in one and recall it in another. This public repository contains examples and setup instructions for the hosted MCP server.
 
 - **Remote endpoint:** `https://tronmode.ai/mcp`
 - **Transport:** Streamable HTTP
 - **Authentication:** TronMode OAuth in your browser
 - **Local installation:** None; no npm package, API key or bearer token is required
 - **Official registry:** `ai.tronmode/memory`
+
+## Try a decision handoff
+
+[Save a decision in ChatGPT and recall it in Claude](./examples/chatgpt-to-claude/). The example includes two prompts, the MCP tool calls behind them and a way to verify the saved and recalled memory IDs.
 
 ## Add TronMode to Cline
 
