@@ -26,6 +26,14 @@ say so.
 
 Review the destination and approve the save if ChatGPT asks. Keep the returned **memory ID** for comparison. If there is no successful tool result, the MCP save has not been verified.
 
+### If ChatGPT cannot call the write tool
+
+You can still try the handoff on a personal account. The [Chrome Companion walkthrough](https://tronmode.ai/developers/chatgpt-to-claude) shows the **Save to TronMode** button on a ChatGPT reply. There is also a manual route that requires no extension:
+
+1. In ChatGPT, ask it to repeat your fictional decision verbatim, including your run label. Copy that reply.
+2. In the [TronMode console](https://tronmode.ai/app), select your demo organisation and project. Choose **New memory**, paste the reply, set **Kind** to **decision**, leave **Scope** on **project**, then choose **Create memory**. Check that the sentence appears in the selected project.
+3. Continue with the Claude prompt below. On this route you made the save in the console. You can compare Claude’s returned memory ID with the decision’s ID in the project’s JSON export.
+
 ## 2. Recall in a fresh Claude chat
 
 Open a blank chat and select TronMode. Paste only this question after replacing the two names and the run label. Keep the decision, the ChatGPT conversation and the saved ID out of Claude’s prompt.
