@@ -12,6 +12,8 @@ Connect AI tools to [TronMode](https://tronmode.ai) to save a decision in one an
 
 [Save a decision in ChatGPT and recall it in Claude](./examples/chatgpt-to-claude/). The example includes two prompts, the MCP tool calls behind them and a way to verify the saved and recalled memory IDs.
 
+[Follow a release decision from Claude Code to Codex](./examples/memory-sources/). Inspect the exact recall result, see both people’s version history and open the original source of an imported memory.
+
 ## Add TronMode to Cline
 
 1. Open the Cline panel and select **MCP Servers**.

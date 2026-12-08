@@ -1,0 +1,34 @@
+{
+  "source": {
+    "tool": "Web console",
+    "createdAt": "2026-12-08T01:35:32.389Z",
+    "documentTitle": null
+  },
+  "createdAt": "2026-12-08T01:35:32.389Z",
+  "createdVia": "web",
+  "supersededBy": "9c04d8db-391f-47b7-96dd-0ed1b7c693c1",
+  "id": "2d0bcb82-21c7-4dae-9f5e-352a6ac8f2e5",
+  "orgId": "a8815d98-6d0f-4b2d-9bf2-a472759715e1",
+  "projectId": "1959a519-d6de-4600-9e1c-a448bfc9092b",
+  "kind": "decision",
+  "content": "Amber Relay will print the packing slips on Tuesday.",
+  "scope": "project",
+  "status": "superseded",
+  "confidence": 1,
+  "origin": "user_confirmed",
+  "sensitivity": "normal",
+  "validFrom": "2026-12-08T01:35:32.400Z",
+  "validTo": "2026-12-08T01:35:36.827Z",
+  "observedAt": "2026-12-08T01:35:32.400Z",
+  "expiresAt": null,
+  "sources": [
+    {
+      "tool": "Web console",
+      "createdAt": "2026-12-08T01:35:32.389Z",
+      "documentTitle": null,
+      "sourceId": null,
+      "sourceChunkId": null,
+      "locator": null
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "source": {
+    "tool": "Claude Code (attribution_qa)",
+    "createdAt": "2026-12-08T01:37:40.894Z",
+    "documentTitle": null
+  },
+  "createdAt": "2026-12-08T01:37:40.894Z",
+  "createdVia": "mcp",
+  "supersededBy": null,
+  "id": "8005ba0b-75d7-4fc5-a30b-f7b79f0c1303",
+  "orgId": "a8815d98-6d0f-4b2d-9bf2-a472759715e1",
+  "projectId": "1959a519-d6de-4600-9e1c-a448bfc9092b",
+  "kind": "decision",
+  "content": "Amber Relay will ship on Friday after the packaging check.",
+  "scope": "project",
+  "status": "active",
+  "confidence": 1,
+  "origin": "user_confirmed",
+  "sensitivity": "normal",
+  "validFrom": "2026-12-08T01:37:40.903Z",
+  "validTo": null,
+  "observedAt": "2026-12-08T01:37:40.903Z",
+  "expiresAt": null,
+  "sources": [
+    {
+      "tool": "Claude Code (attribution_qa)",
+      "createdAt": "2026-12-08T01:37:40.894Z",
+      "documentTitle": null,
+      "sourceId": null,
+      "sourceChunkId": null,
+      "locator": null
+    }
+  ]
+}
