@@ -1,0 +1,19 @@
+{
+  "id": "8005ba0b-75d7-4fc5-a30b-f7b79f0c1303",
+  "type": "decision",
+  "content": "Amber Relay will ship on Friday after the packaging check.",
+  "confidence": 1,
+  "sensitivity": "normal",
+  "sources": [
+    "Claude Code (attribution_qa) · 2026-12-08T01:37:40.894Z"
+  ],
+  "source": {
+    "tool": "Claude Code (attribution_qa)",
+    "createdAt": "2026-12-08T01:37:40.894Z",
+    "documentTitle": null
+  },
+  "createdVia": "mcp",
+  "createdAt": "2026-12-08T01:37:40.894Z",
+  "supersededBy": null,
+  "validAt": "2026-12-08T01:37:40.903Z"
+}

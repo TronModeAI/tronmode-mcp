@@ -1,0 +1,34 @@
+{
+  "source": {
+    "tool": "Import",
+    "createdAt": "2026-12-08T01:36:38.022Z",
+    "documentTitle": "Amber Relay packaging note.json"
+  },
+  "createdAt": "2026-12-08T01:36:38.022Z",
+  "createdVia": "ingestion",
+  "supersededBy": null,
+  "id": "5e5cab63-28f9-4bb9-b954-0b0f5d097fe0",
+  "orgId": "a8815d98-6d0f-4b2d-9bf2-a472759715e1",
+  "projectId": "1959a519-d6de-4600-9e1c-a448bfc9092b",
+  "kind": "fact",
+  "content": "Amber Relay uses recyclable paper sleeves for the pilot shipment.",
+  "scope": "project",
+  "status": "active",
+  "confidence": 1,
+  "origin": "user_confirmed",
+  "sensitivity": "normal",
+  "validFrom": "2026-12-08T01:36:38.042Z",
+  "validTo": null,
+  "observedAt": "2026-12-08T01:36:38.042Z",
+  "expiresAt": null,
+  "sources": [
+    {
+      "tool": "Import",
+      "createdAt": "2026-12-08T01:36:38.022Z",
+      "documentTitle": "Amber Relay packaging note.json",
+      "sourceId": "fe8b5894-8c93-4dc5-8604-569657f65bb7",
+      "sourceChunkId": "2703618f-9a4c-4ec4-a854-3dbfe33d8933",
+      "locator": "user_created"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "site": "https://tronmode.ai",
+  "date": "2026-12-08",
+  "project": "Release notebook",
+  "description": "Two synthetic accounts in one production organisation. Native Claude Code and Codex used individually authorised MCP connections. PNGs of JSON are browser renders of the saved, unmodified memory objects.",
+  "counts": {
+    "Current": 4,
+    "History": 5
+  },
+  "files": {
+    "00-production-home-phone.png": "1313486c5b157d03779204401727d196e1f14c9fbf8f4dd30c0e0e3f873d0144",
+    "01-claude-save-result.json": "785726e62c3b79dc99f9a01f34e84d7617689fa1c62a6d51385239f06ff65e08",
+    "01-claude-save-viewed-by-riley.png": "95cc5958914375c376402fb702ba4718db54aa837b0f8700519d0649853086c9",
+    "02-codex-recall.json": "ce7d8e00065904edb158c0116f964d9c26432306594e39de37134d633fe99caf",
+    "02-codex-recall.png": "9fb73f5b507731bae26feaaa19700729716d71e1d39cdabe389ae04ddbd83ea7",
+    "03-web-console-save.png": "5cfe6778821373c4d75aac5e70ece7dafa6e5164a836de7c4fa5353cfc6c947b",
+    "04-history-both-versions.png": "562891c170e6ffa7b05016d2d0d499d9c938954a9786e2b548ba2d1b418179a3",
+    "04a-correction-by-riley.png": "e43ae7b7e0603a5b46e7da61156a00f457329794305c73f4f070f0d8cdacdb93",
+    "04b-original-by-morgan.png": "a777285622da99461a1b15f33001eacd0bbe835d364c29f4cd89bc49f92f3958",
+    "04c-previous-version-source.json": "e18d4ec08ba7b8932ccaef10607bbf6a8fa63d2cbdfef0b6251f03071cb9b10a",
+    "04c-previous-version-source.png": "ab6e9d196c2a49a45937075e779cf776c15d275fdecf9f27b1451d7f6ad1623f",
+    "05a-import-before-approval.png": "d5380a5ed87af4602f0087ee101b41e6ef640a3bfebea79c96d4796c8fdaaa60",
+    "05b-import-title-link.png": "ded3dd090bfe5252de49d9407bd0108c78fea6da2dca60137d0fb9e2fd4bbf1e",
+    "05c-open-original-document.png": "e85626ffab22615dedca521d9d3c7d059454d5e998c4fdd5e3821fdb8484567f",
+    "05d-get_memory-import.json": "841e60ff46f372b7777b9ceefa4e0f455f930a7d4e9a45d9f7adcd9403c8c00e",
+    "05d-recall_memories-import.json": "2494d8a8dc75e5cdcbfa1a4c26791240981779df03ffb333a7bf8545665de6e1",
+    "05e-original-document-check.json": "8b6dab96bda686de8c53209287afaf1d0a17c8cc5fa9c3792245d2afbe51264f",
+    "06a-current-byline-check.png": "4874898d0eac3b85a8160bb2033ba2244c2649b3efbfac14ea70cb56ee2390f3",
+    "06b-personal-details.png": "412c2133b51b61eebff74f9afa07a1ff97a1669fef01c912f605c40a99671c69",
+    "06c-all-history-bylines.png": "6c2b004057d6ebfbd30f775cfaf22d7c8678d0d0ee7dd5e754a3165bb4d244fb",
+    "07-backfilled-claude-card.png": "917d7fbff146eaa2aa9a6b99a88c0665f8053b81840c53e335d295b7659fc8bc",
+    "08a-access-log-save.png": "457bfd7f82c9d2405a66a58a0016bb767016dd4d61a4c2149519b48c6eeed758",
+    "08b-access-log-recall.png": "84c5d6202887d91d9e293417889bc756f8dbf0c37a8d727bdb23ceead5cb0610",
+    "08c-companion-recall-unsent.png": "ad63d9232de0bc9bb59a09e83cce4e46ae105e62f1f5e03fa19a407d92e74e02",
+    "09-cleanup-empty-project.png": "aa27c2409072b3284a2e586c25c08b27b00da3efb7b99d8086273012d6efff63",
+    "before-codex-recall.png": "02ba8e177c850de334835cde6aa4d1bb0adf64229e06ca13e4aa9008fce2cf0e",
+    "before-legacy-mcp-card.png": "24697f1057168a4b7ded63c77bfda072a53bf08666f4de21a0317b4a354e5324",
+    "cleanup.json": "622e9d70386c86c49b61837fd63cfdc5edc34dd462fcc35c3efdb64e6af015fc"
+  }
+}

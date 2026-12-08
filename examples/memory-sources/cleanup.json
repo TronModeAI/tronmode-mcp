@@ -1,0 +1,11 @@
+{
+  "site": "https://tronmode.ai",
+  "verifiedAt": "2026-12-08T02:16:49.224Z",
+  "project": "Release notebook",
+  "testVersionsBeforeCleanup": 5,
+  "remainingReadableTestVersions": 0,
+  "projectRecallResultsAfterCleanup": 0,
+  "sourceRemovalRequested": true,
+  "originalDocumentHTTPStatusAfterCleanup": 404,
+  "testAccountsRemoved": 2
+}
